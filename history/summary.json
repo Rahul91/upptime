@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/buildatscale.tech.ico",
     "slug": "buildatscale",
     "status": "up",
-    "uptime": "75.98%",
+    "uptime": "75.99%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "35.21%",
-    "uptimeMonth": "9.48%",
-    "uptimeYear": "0.68%",
-    "time": 578,
-    "timeDay": 1108,
-    "timeWeek": 551,
-    "timeMonth": 551,
-    "timeYear": 551,
+    "uptimeWeek": "51.67%",
+    "uptimeMonth": "13.27%",
+    "uptimeYear": "0.99%",
+    "time": 582,
+    "timeDay": 265,
+    "timeWeek": 480,
+    "timeMonth": 480,
+    "timeYear": 480,
     "dailyMinutesDown": {
       "2026-11-30": 545,
       "2026-11-29": 1440,
@@ -377,8 +377,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   }
 ]
