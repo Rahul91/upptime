@@ -4,17 +4,17 @@
     "url": "https://buildatscale.tech",
     "icon": "https://icons.duckduckgo.com/ip3/buildatscale.tech.ico",
     "slug": "buildatscale",
-    "status": "up",
-    "uptime": "76.13%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "76.14%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "51.97%",
-    "uptimeYear": "4.22%",
-    "time": 650,
-    "timeDay": 218,
-    "timeWeek": 315,
-    "timeMonth": 401,
-    "timeYear": 401,
+    "uptimeMonth": "54.11%",
+    "uptimeYear": "4.39%",
+    "time": 626,
+    "timeDay": 132,
+    "timeWeek": 294,
+    "timeMonth": 380,
+    "timeYear": 380,
     "dailyMinutesDown": {
       "2026-11-30": 545,
       "2026-11-29": 1440,
@@ -365,7 +365,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2026-12-16": 0
     }
   }
 ]
